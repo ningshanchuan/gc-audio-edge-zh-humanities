@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/unity-diplomacy", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "19ce23c1 1f2d5c82 28a4a387 34a9863a 35aee2c5 411e9f85 4199e67d 419d9089 4622e7f8 67c23750 6acd1b12 6af833e3 7045b539 776e57ad 781aa43c 7d674437 80148a3f 8cc54e47 8de5dcfa 913760e7 92f66353 95de0ae7 9c77f676 9f94691b a104230b a108d2de a4e45f03 aa19d396 bc5bc723 cfb66583 d0705cea e4f85555 e607f84a e8149d00 ee3ee37a f0da696e f3711b04 ffb05cea"});

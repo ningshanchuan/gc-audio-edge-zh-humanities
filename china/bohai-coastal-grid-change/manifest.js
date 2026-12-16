@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/bohai-coastal-grid-change", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0aaf42ed 0ac57a72 1e2df53f 27d56748 2807d8a7 2ad56c01 2c376907 2f262290 30b01289 30d09bb6 37b78669 3beed56a 3cc6d985 4261057c 483ae486 4f42e43c 51dc3f29 533d0045 77d5e538 78a1f1db 79d5e85e 7ad5e9f1 7cd5ed17 89b50730 933f7cac a08b6ca7 a41caa05 a555aff7 a56b6303 a698a793 aaee3714 b11d0f77 bb49d60b bd782a40 c5d98850 c9470d7b d5ba517a dbc73fa5 dd86b25d df656a4d e642db56 f1638516"});

@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/kubuqi-solar-footprints", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "0aaf42ed 0ac57a72 0c5c987c 27d56748 2807d8a7 29d56a6e 2ad56c01 37b78669 37ca7fde 4261057c 483ae486 5e58654a 626ffe42 898e52ce 89a17ad1 8acd6d15 8e4f29fc 9984b247 a06dee1e a08b6ca7 a555aff7 abfe7054 ad817882 baefee6b bb49d60b bed947a2 c0442c83 c5d98850 ccaf1c18 d90fccff ef07c255"});

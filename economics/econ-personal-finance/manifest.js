@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:economics/econ-personal-finance", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "1170a879 13a9d0fe 1f2d5c82 2f1d1f9e 329c232b 34a9863a 411e9f85 4622e7f8 55576519 59ad6552 59c1e413 67c23750 6a751c74 6af833e3 7045b539 76e4b4d3 781aa43c 7d674437 840fa55e 8cc54e47 8de5dcfa 9000f1c6 913760e7 92f66353 95de0ae7 9c77f676 9f94691b a104230b aa19d396 ac497f84 bc5bc723 ce879d2b d0705cea e4f85555 e8149d00 ee3ee37a f03eb204 f3711b04 f67b9476"});

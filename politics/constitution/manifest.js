@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:politics/constitution", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "055134e8 0b144792 0ecbddcc 124cb9ca 19ce23c1 1fc7d1b3 2032e7a6 230125f4 290befcf 2b514c12 2cc92688 329c232b 40868d4d 4cc37f7d 51b9d0e0 5cfd2054 61cd6650 6a751c74 6acd1b12 6b63bade 7b6cfc46 7f24978f 81b0666a 86478741 9a5851b7 a6303c07 aa7d31ac ab5a8ba6 aec04be8 bea7d454 d885905a dde3ad62 e25cba00 e3a7409a f9c43b94 fdcf4759"});

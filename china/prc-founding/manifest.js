@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/prc-founding", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "004fb4ce 01f686f8 06cc044b 07b12355 0b144792 0ed683ad 10c6d518 124cb9ca 17ac5b63 19ce23c1 1cc9da4c 2032e7a6 2b514c12 3820cf42 4cc37f7d 61cd6650 6b63bade 74724c5b 78af2883 7abef612 7b6cfc46 7f24978f 95340a9b aec04be8 b6699a71 d15e7a53 d85378b4 d99d64e6 de8b4ea9 e25cba00 e47c44e6 f1dbecd1 f4ee6f86 f9c43b94 fd689b98 fdcf4759"});

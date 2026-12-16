@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/changchun-truck-assembly-records", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "03a4ac06 0aaf42ed 0ac57a72 1e2df53f 20b23491 2807d8a7 2d7e9955 30b01289 30d09bb6 37b78669 37ca7fde 3beed56a 4261057c 483ae486 5e58654a 89a17ad1 89b50730 8acd6d15 8e4f29fc 933f7cac 9984b247 9b2c2927 a08b6ca7 a555aff7 a56b6303 aaee3714 abfe7054 b11d0f77 bb49d60b bed947a2 c0442c83 c5d98850 c9470d7b ccaf1c18 d5ba517a d5f8e892 df656a4d e58b3c10 e642db56"});

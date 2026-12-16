@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/tang-sancai-object-evidence", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "03a4ac06 0aaf42ed 0ac57a72 2807d8a7 37b78669 37ca7fde 4261057c 483ae486 898e52ce 89a17ad1 8acd6d15 8e4f29fc 9984b247 a555aff7 a56b6303 abfe7054 bb49d60b bed947a2 c0442c83 c5d98850 ccaf1c18 d90fccff feac2d3d"});

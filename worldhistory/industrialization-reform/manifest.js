@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:worldhistory/industrialization-reform", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "047458f1 07a79f3c 0bdb01a6 0c7a1562 13426771 150db531 19324f6d 20a56afc 2891fc19 32ca463e 38b401c0 407c1a66 40becc6a 4304eb63 51c74cf1 53661e48 547bc35a 578a2b6f 58ffebd3 5972fe5f 64f81e17 6a19992e 6d340d25 6d855c7e 856021ce 882c6ad2 8bc5592b 914cc159 b6ea2a52 b9051589 bc8aacfa c0a38041 cce88e91 d1b91c1f d4599f0f e3d9ceab f0206924 f55b73f5"});
