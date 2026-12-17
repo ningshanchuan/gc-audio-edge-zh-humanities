@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:politics/rule-of-law", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": ""});
+LabAudioManifest({"lesson": "edge:politics/rule-of-law", "voice": "edge zh-CN-XiaoxiaoNeural", "zh": "00149e86 02fa1089 0a1b3e3e 0ccb4029 0cd398ea 1778b4f1 2bdf3d92 2da26c58 3a0b32c2 42f09c27 4bfb2473 4f302078 51a5a522 5ccdc507 65a255de 6a0a48d9 707d1b5a 717e626f 757555a3 7c56b0ed 89074144 89498a5c 8c3b38bd 8c4e8d2f 8cd36c19 976a9272 999087ef a2b82036 a351e8b8 a92c569b b4ffca30 ba204bdb d9ade888 dc57bd86 e1d3ec5c e44b17c5 e6b1645d ee28b9cb"});
